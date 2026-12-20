@@ -5,34 +5,113 @@
   <meta name="viewport" content="width=device-width, initial-scale=1.0" />
   <title>Privacy Policy — TailNest</title>
   <style>
-    :root { --bg:#FAF7F2; --card:#FFFFFF; --primary:#1E5644; --accent:#D96B43; --text:#1D231F; --muted:#56605A; --border:#E5DDD0; }
-    body { margin:0; padding:24px 16px; background:var(--bg); color:var(--text); font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Arial,sans-serif; line-height:1.65; }
-    .container { max-width:760px; margin:0 auto; background:var(--card); border:1px solid var(--border); border-radius:18px; padding:32px 28px; }
-    h1, h2 { color:var(--primary); }
-    .badge { display:inline-block; background:#D5EDE3; color:#0A2E22; font-weight:600; font-size:0.85rem; padding:4px 12px; border-radius:999px; margin-bottom:10px; }
-    .disclaimer { background:#FFF3D6; border-left:4px solid var(--accent); padding:14px 16px; border-radius:8px; margin-top:20px; }
-    .muted { color:var(--muted); font-size:0.92rem; }
+    :root {
+      --bg: #FAF7F2;
+      --card: #FFFFFF;
+      --primary: #1E5644;
+      --accent: #D96B43;
+      --text: #1D231F;
+      --muted: #56605A;
+      --border: #E5DDD0;
+    }
+    body {
+      margin: 0;
+      padding: 24px 16px;
+      background-color: var(--bg);
+      color: var(--text);
+      font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 32px 28px;
+      box-shadow: 0 6px 24px rgba(29, 35, 31, 0.05);
+    }
+    h1 {
+      margin-top: 0;
+      color: var(--primary);
+      font-size: 1.85rem;
+    }
+    h2 {
+      color: var(--primary);
+      font-size: 1.2rem;
+      margin-top: 26px;
+    }
+    .badge {
+      display: inline-block;
+      background: #D5EDE3;
+      color: #0A2E22;
+      font-weight: 600;
+      font-size: 0.85rem;
+      padding: 4px 12px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    .disclaimer {
+      background: #FFF3D6;
+      border-left: 4px solid var(--accent);
+      padding: 14px 16px;
+      border-radius: 8px;
+      margin-top: 20px;
+    }
+    .muted {
+      color: var(--muted);
+      font-size: 0.92rem;
+    }
   </style>
 </head>
 <body>
   <main class="container">
-    <span class="badge">100% Offline &amp; Privacy-First</span>
+    <span class="badge">Local Pet Records &amp; Privacy-First</span>
     <h1>Privacy Policy for TailNest</h1>
-    <p class="muted">Last updated: November 21, 2026</p>
-    <p>Thank you for using <strong>TailNest</strong>, an offline pet care and health organizer designed for dogs, cats, birds, fish, rabbits, reptiles, and small companions.</p>
-    <h2>1. Zero Personal Data Collection</h2>
-    <p>TailNest works completely offline. We do not require user accounts or sign-in, and we do not collect, transmit, track, sell, or share any personal information, pet health logs, photos, location data, or device identifiers with external servers or third parties.</p>
+    <p class="muted">Last updated: December 20, 2026</p>
+
+    <p>
+      Thank you for using <strong>TailNest</strong>, a pet care and health organizer designed for dogs, cats, birds, fish, rabbits, reptiles, and small companions. Your pet's health records remain strictly on your own device.
+    </p>
+
+    <h2>1. Local-Only Pet Data</h2>
+    <p>
+      TailNest does <strong>not</strong> require user accounts or sign-in, and we do <strong>not</strong> upload or sell your personal information, pet health logs, photos, microchip IDs, or location data to our own servers. All pet care records stay locally on your device.
+    </p>
+
     <h2>2. Local On-Device Storage &amp; Backups</h2>
-    <p>All pet profiles, vaccination logs, weight records, symptom notes, daily care routines, and expenses are stored locally on your own device. Optional JSON backup exports remain strictly under your own control.</p>
+    <p>
+      All pet profiles, vaccination logs, weight records, symptom notes, daily care routines, and expenses are stored locally on your own device. You may optionally export or restore a local JSON backup file using Android's standard file picker; these files remain under your direct control.
+    </p>
+
     <h2>3. Permissions &amp; Android Photo Picker</h2>
-    <p>Pet photos are attached using the zero-permission Android Photo Picker. Broad storage permissions are never requested. Dialing your saved vet, adding calendar reminders, or sharing a Vet PDF happens only when you tap those actions.</p>
-    <h2>4. Third-Party Services &amp; Future Updates</h2>
-    <p>The current offline version contains no third-party analytics, tracking SDKs, or ad networks. If advertising (such as Google AdMob) is added in a future release, this Privacy Policy and the Google Play Data Safety section will be updated prior to release.</p>
+    <p>
+      TailNest follows least-privilege privacy principles:
+    </p>
+    <ul>
+      <li><strong>Photos:</strong> Pet photos are selected via the zero-permission Android Photo Picker and copied into private app storage. Broad storage permissions are never requested.</li>
+      <li><strong>Phone Dialer, Calendar &amp; Share Sheet:</strong> Calling your saved veterinarian, adding a vaccine reminder to your calendar, or sharing an exported Vet PDF report only opens your device's standard system apps when you explicitly tap those actions.</li>
+    </ul>
+
+    <h2>4. Advertising &amp; Third-Party Services (Google AdMob)</h2>
+    <p>
+      Beginning with version 1.1, TailNest displays non-intrusive banner advertisements provided by <strong>Google AdMob</strong> (Google LLC) to help support ongoing app maintenance. When an internet connection is available, Google AdMob and the Google User Messaging Platform (UMP) may collect and process limited technical data such as your device's Advertising ID (AD_ID), approximate IP-based location, diagnostics, and ad interaction data in order to serve and measure ads.
+    </p>
+    <ul>
+      <li><strong>No Pet Data Shared:</strong> TailNest never shares your pet profiles, medical notes, photos, or expenses with Google AdMob or any advertiser.</li>
+      <li><strong>Consent &amp; Controls:</strong> Users in the EEA, UK, and eligible regions are presented with a Google consent choice before ads load. You can also reset or delete your Advertising ID anytime in your Android device settings (<em>Settings → Privacy → Ads</em>).</li>
+      <li><strong>Google Privacy Policy:</strong> Learn how Google handles data at <a href="https://policies.google.com/privacy" target="_blank" rel="noopener noreferrer">https://policies.google.com/privacy</a> and <a href="https://policies.google.com/technologies/ads" target="_blank" rel="noopener noreferrer">https://policies.google.com/technologies/ads</a>.</li>
+    </ul>
+
     <h2>5. Children's Privacy</h2>
-    <p>TailNest is intended for general pet owners (13+ / 18+) and does not knowingly collect personal information from children.</p>
+    <p>
+      TailNest is intended for general pet owners and adults (13+ / 18+) and does not knowingly collect personal information from children.
+    </p>
+
     <div class="disclaimer">
-      <strong>Veterinary &amp; Educational Disclaimer:</strong> TailNest is an organizational and educational reference tool only. It does not diagnose, treat, or replace licensed veterinary care. Always contact a qualified veterinarian in an emergency.
+      <strong>Veterinary &amp; Educational Disclaimer:</strong> TailNest is an organizational and educational reference tool only. It does not diagnose, treat, cure, or prevent any disease and does not replace licensed veterinary care. In any emergency, contact a qualified veterinarian immediately.
     </div>
+
     <h2>6. Contact Us</h2>
     <p>Questions? Contact: <a href="mailto:pinki.tumpa.de2000@gmail.com">pinki.tumpa.de2000@gmail.com</a></p>
   </main>
